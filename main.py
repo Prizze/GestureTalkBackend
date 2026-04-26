@@ -9,6 +9,10 @@ app = Flask(__name__)
 with open('model.pkl', 'rb') as model_file:
     model = pickle.load(model_file)
 
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({"status": "healthy"}), 200
+
 def extract_features(landmarks):
 
     #Преобразует landmarks (список координат x, y, z) в признаки

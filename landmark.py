@@ -104,8 +104,10 @@ if __name__ == "__main__":
     image_folders = [f"img/{i}" for i in range(1, 36)]
     labels = list(range(1, 36))
 
-    X, Y = get_landmarks_and_labels(image_folders, labels)
+    print(labels)
 
-    print(f"X: {X}")
-    print(f"Y: {Y}")
+    #X, Y = get_landmarks_and_labels(image_folders, labels)
+
+    #print(f"X: {X}")
+    #print(f"Y: {Y}")
 
